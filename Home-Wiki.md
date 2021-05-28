@@ -2,6 +2,9 @@
 
 ### Here you can find some of the example works I have done till now. 
 
+- [NLP - Spelling Correction Program with Python](https://github.com/anekinsky/assignments/tree/master/NLP%20-%20Spelling%20Correction)
+
+- [NLP - Word Segmentation w/o Spaces btw Words with Python](https://github.com/anekinsky/assignments/tree/master/NLP%20-%20Word%20Segmentation%20w:o%20Spaces%20btw%20Words)
 
 - [Library Simulation Program with Java](https://github.com/anekinsky/assignments/tree/master/CMPE160-Sp19-P1)
 
