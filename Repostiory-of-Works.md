@@ -6,7 +6,7 @@
 
 - [NLP - Word Segmentation w/o Spaces btw Words with Python](https://github.com/anekinsky/assignments/tree/master/NLP%20-%20Word%20Segmentation%20w:o%20Spaces%20btw%20Words)
 
-- [Gradient Descent Algorithm to Find The Absolute Maximum with Python](https://github.com/anekinsky/assignments/tree/master/LastAssignment)
+- [Mimicking Gradient Descent Algorithm to Find The Absolute Maximum with Python](https://github.com/anekinsky/assignments/tree/master/LastAssignment)
 
 - [Command Line Program for Identifying Identical Files and Directories with Python](https://github.com/anekinsky/assignments/tree/master/EKIN_GUNGOR_2018400261)
 
