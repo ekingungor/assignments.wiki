@@ -1,6 +1,6 @@
 # Welcome to my repository!
 
-## Here you can find some of the example works I have done till now. 
+### Here you can find some of the example works I have done till now. 
 
 - [NLP - Spelling Correction Program with Python](https://github.com/anekinsky/assignments/tree/master/NLP%20-%20Spelling%20Correction)
 
