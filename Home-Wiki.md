@@ -1,0 +1,22 @@
+## Welcome to the my repository!
+
+### Here you can find some of the example works I have done till now. 
+
+
+- [Library Simulation Program with Java](https://github.com/anekinsky/assignments/tree/master/CMPE160-Sp19-P1)
+
+- [Cargo Delivery Simulation Program with Java](https://github.com/anekinsky/assignments/tree/master/CMPE160-Sp19-P2)
+
+- [Puzzle Solver with Java](https://github.com/anekinsky/assignments/tree/master/CMPE160-Sp19-P3)
+
+- [Tic Tac Toe Game with Java](https://github.com/anekinsky/assignments/tree/master/cmpe150-Assignment2)
+
+- [Recursion Practices with Java](https://github.com/anekinsky/assignments/tree/master/cmpe150-Assignment3)
+
+- [Restaurant Analogy for Hashing with C++](https://github.com/anekinsky/assignments/tree/master/cmpe250-assignment2-anekinsky-master)
+
+- [Civil Airline Analogy for Hashing with C++](https://github.com/anekinsky/assignments/tree/master/cmpe250-assignment3-anekinsky-master)
+
+- [Map Analogy for Graphs, Shortest Path Algorithms etc. with C++](https://github.com/anekinsky/assignments/tree/master/cmpe250-assignment4-anekinsky-master)
+
+- [Utility Maximization Analogy for Dynamic Programming with C++](https://github.com/anekinsky/assignments/tree/master/cmpe250-assignment5-anekinsky-master)
