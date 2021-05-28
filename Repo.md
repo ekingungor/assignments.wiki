@@ -2,7 +2,7 @@
 
 ### Here you can find some of the example works I have done till now. 
 
-- [ML - Adversarial Attack on Time Series Data](https://github.com/ekingungor/assignments/tree/master/Adversarial%20Attack%20on%20Time%20Series%20Data)
+- [ML - Adversarial Attack on Time Series Data Models](https://github.com/ekingungor/assignments/tree/master/Adversarial%20Attack%20on%20Time%20Series%20Data)
 
 - [NLP - Spelling Correction Program with Python](https://github.com/anekinsky/assignments/tree/master/NLP%20-%20Spelling%20Correction)
 
